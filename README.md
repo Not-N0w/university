@@ -1,4 +1,9 @@
-# university
-Projects and extended labs from core courses at ITMO University (System and Applied Software track).
+# University
 
-📄 Lab assignments and detailed task descriptions can be found inside the attached PDF reports.
+Projects and extended lab assignments from core courses at ITMO University, completed as part of the System and Applied Software program.
+
+## Author
+
+Yaroslav Makogon  
+ITMO University  
+Faculty of Software Engineering and Computer Systems

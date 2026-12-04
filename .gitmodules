@@ -26,3 +26,35 @@
 	path = 1-year/programming/lab2
 	url = https://github.com/Not-N0w/pokemons-lab2.git
 	branch = master
+[submodule "2-year/web-programming/web-lab1"]
+	path = 2-year/web-programming/web-lab1
+	url = https://github.com/Not-N0w/web-lab1.git
+[submodule "2-year/web-programming/web-lab2"]
+	path = 2-year/web-programming/web-lab2
+	url = https://github.com/Not-N0w/web-lab2.git
+[submodule "2-year/web-programming/web-lab3"]
+	path = 2-year/web-programming/web-lab3
+	url = https://github.com/Not-N0w/web-lab3.git
+[submodule "2-year/web-programming/web-lab4"]
+	path = 2-year/web-programming/web-lab4
+	url = https://github.com/Not-N0w/web-lab4
+[submodule "2-year/fundamentals-of-softwarуe-engineering/FoSE-lab2"]
+	path = 2-year/fundamentals-of-softwarуe-engineering/FoSE-lab2
+	url = https://github.com/Not-N0w/opi-lab2.git
+[submodule "2-year/software-engineering-fundamentals/SEF-lab2"]
+	path = 2-year/software-engineering-fundamentals/SEF-lab2
+	url = https://github.com/Not-N0w/opi-lab2.git
+[submodule "2-year/software-engineering-fundamentals/SEF-lab3"]
+	path = 2-year/software-engineering-fundamentals/SEF-lab3
+	url = https://github.com/Not-N0w/web-lab4.git
+	branch = opi-lab3
+[submodule "2-year/software-engineering-fundamentals/SEF-lab4"]
+	path = 2-year/software-engineering-fundamentals/SEF-lab4
+	url = https://github.com/Not-N0w/web-lab4.git
+	branch = opi-lab4
+[submodule "2-year/computer-science-architecture/csa-scheme"]
+	path = 2-year/computer-science-architecture/csa-scheme
+	url = https://github.com/Not-N0w/csa-lab3-scheme
+[submodule "2-year/computer-science-architecture/csa-lab4"]
+	path = 2-year/computer-science-architecture/csa-lab4
+	url = https://github.com/Not-N0w/csa-lab4
